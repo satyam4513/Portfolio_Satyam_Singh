@@ -6,6 +6,7 @@ import { FiMoon, FiSun } from "react-icons/fi";
 import type { PortfolioData } from "@/data/portfolio";
 import { EducationContactSection } from "./portfolio/education-contact-section";
 import { ExperienceSection } from "./portfolio/experience-section";
+import { FooterSection } from "./portfolio/footer-section";
 import { HeroSection } from "./portfolio/hero-section";
 import { ImpactSection } from "./portfolio/impact-section";
 import { ProjectsSection } from "./portfolio/projects-section";
@@ -78,6 +79,7 @@ export function PortfolioPage({ data }: PortfolioPageProps) {
       <ProjectsSection data={data} />
       <SkillsSection data={data} />
       <EducationContactSection data={data} />
+      <FooterSection data={data} />
     </main>
   );
 }

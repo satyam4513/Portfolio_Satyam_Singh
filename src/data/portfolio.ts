@@ -12,8 +12,8 @@ export const portfolio = {
   availability: "Open to software development, platform engineering, and product-focused roles.",
   profileImage: "/profile-placeholder.svg",
   links: {
-    github: "https://github.com/",
-    linkedin: "https://www.linkedin.com/",
+    github: "https://github.com/satyam4513",
+    linkedin: "https://www.linkedin.com/in/satyam-singh-u13737/",
     email: "mailto:singhsatyam13102003@gmail.com",
   },
   stats: [

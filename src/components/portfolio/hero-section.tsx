@@ -58,25 +58,15 @@ export function HeroSection({ data }: HeroSectionProps) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
-            <div className="profile-card profile-card-hero">
+            <div className="profile-card glass-card profile-card-small">
               <div className="profile-image-wrap">
                 <Image
                   src={data.profileImage}
                   alt={data.name}
                   fill
                   priority
-                  sizes="(max-width: 768px) 320px, 420px"
+                  sizes="(max-width: 768px) 160px, 240px"
                 />
-              </div>
-              <div className="profile-card-body">
-                <p>Profile</p>
-                <h3>{data.name}</h3>
-                <strong>{data.availability}</strong>
-                <div className="highlight-strip">
-                  {data.highlightStrip.map((item) => (
-                    <span key={item}>{item}</span>
-                  ))}
-                </div>
               </div>
             </div>
 
